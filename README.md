@@ -27,3 +27,10 @@ A Flutter mobile app for a beauty e-commerce store, connected to a live CMS.
 
 ## Getting started
 
+```bash
+flutter pub get
+flutter run
+```
+
+> Note: `firebase_options.dart` is in the repo; add your own Firebase config
+> before running against a different project.
