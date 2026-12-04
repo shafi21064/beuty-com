@@ -1,16 +1,29 @@
-# _ecommerce_flutter
+# Beauty E-Commerce App (Flutter)
 
-This is the flutter mobile application for active ecommerce cms
+A Flutter mobile app for a beauty e-commerce store, connected to a live CMS.
 
-## Getting Started
+## What it does
 
-This project is a starting point for a Flutter application.
+- Browse products, categories and flash-sale countdowns
+- Product details with image gallery, ratings and reviews
+- Cart, checkout and order tracking (timeline view)
+- Sign in with Google / Facebook, OTP-ready phone input
+- Push notifications, in-app chat bubbles, webview pages
+- Bangla + English (l10n)
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+- **Flutter** (Dart), **Provider** for state management
+- **Firebase Auth** + Facebook/Google sign-in
+- REST API via `http` package, `cached_network_image`, `carousel_slider`
+- `webview_flutter`, `google_maps_place_picker`, `flutter_rating_bar`
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project structure
+
+- `lib/screens/` — UI screens (home, product, cart, checkout, orders)
+- `lib/providers/` — Provider state (cart, auth, products)
+- `lib/repositories/` + `lib/services/` — API layer
+- `lib/data_model/` — models, `lib/l10n/` — translations
+
+## Getting started
+
